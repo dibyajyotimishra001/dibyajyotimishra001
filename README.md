@@ -1,8 +1,8 @@
 ### Hi there 👋
 
-I am an engineering student focused on **Full-Stack AI/ML Engineering** and **Systems Architecture**. My core approach revolves around building strong foundational logic from scratch—combining low-level memory management in **C**, scalable backend pipelines in **Python**, and zero-latency, decoupled frontend interfaces using **Vanilla JavaScript, HTML5, and CSS3**.
+I am a **Founding Full-Stack Systems Architect** focused on engineering **0-to-1 Production Cloud & Backend Systems**. My core approach revolves around building strong foundational logic from scratch—combining low-level memory management in **C**, scalable asynchronous backend pipelines in **Python (FastAPI & MongoDB)**, and zero-latency, decoupled frontend interfaces using **Vanilla JavaScript, HTML5, and CSS3**.
 
-Alongside mastering core data structures and algorithms, I leverage AI workflows as a force multiplier to rapidly architect and ship responsive web applications—such as my browser-based typing game, **Alpha Keystorm**, and decoupled JSON-driven web systems.
+Alongside mastering core data structures and algorithms, I leverage AI workflows as a force multiplier to rapidly architect, secure, and deploy full-stack cloud applications—such as my production-grade ERP system, **Campus-Management**, and decoupled JSON-driven architectures like **Themes-Core**.
 
 #### Languages and Tools:
 <p align="left"> 
@@ -36,10 +36,10 @@ Alongside mastering core data structures and algorithms, I leverage AI workflows
 </p>
 
 #### Current Focus:
-- Mastering **Full-Stack AI/ML Engineering**—bridging Python backends and ML pipelines with dynamic frontend interfaces.
-- Architecting decoupled, high-performance web applications using **Python, FastAPI, MongoDB, and Vanilla JS**.
-- Deepening systems programming, memory allocation, and core algorithmic logic with **C++** and **Python**.
-- Building production-ready UI layouts from scratch and maintaining a relentless coding streak.
+- Architecting high-concurrency, decoupled backend systems using **Python, Async FastAPI, and MongoDB**.
+- Building zero-latency, modular frontend interfaces from scratch with **Vanilla JS, HTML5, and CSS3**.
+- Strengthening low-level memory allocation, systems logic, and core data structures in **C** and **Python**.
+- Scaling into **NumPy**, scientific computing, and open-source backend engineering while maintaining a relentless coding streak.
 
 #### GitHub Streak Stats:
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dibyajyotimishra001&theme=radical)](https://github.com/dibyajyotimishra001)
