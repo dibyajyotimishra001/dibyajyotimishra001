@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I am a **Founding Full-Stack Systems Architect** focused on engineering **0-to-1 Production Cloud & Backend Systems**. My core approach revolves around building strong foundational logic from scratch—combining low-level memory management in **C**, scalable asynchronous backend pipelines in **Python (FastAPI & MongoDB)**, decoupled frontend interfaces using **Vanilla JavaScript, HTML5, and CSS3**.
+I am a **Full-Stack Systems Architect** focused on engineering **0-to-1 Production Cloud & Backend Systems**. My core approach revolves around building strong foundational logic from scratch—combining low-level memory management in **C**, scalable asynchronous backend pipelines in **Python (FastAPI & MongoDB)**, decoupled frontend interfaces using **Vanilla JavaScript, HTML5, and CSS3**.
 
 Alongside mastering core data structures and algorithms, I leverage AI workflows as a force multiplier to rapidly architect, secure, and deploy full-stack cloud applications—such as my production-grade ERP system, **Campus-Management**, and decoupled JSON-driven architectures like **Themes-Core**.
 
